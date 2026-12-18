@@ -80,7 +80,7 @@ function doInsertRowTable(num, nom, prenom, points) {
 
 // Affiche le contenu du tableau persons dans la console (slide 34)
 function consoleTableau() {
-    console.log(persons);
+   console.table(persons);
 }
 
 // Met à jour l'espace résumé
@@ -182,8 +182,3 @@ function deleteRow() {
     update_summary();
 }
 
-function consoleTableau() {
-    console.log(persons);
-}
-
-init();
