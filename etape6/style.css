@@ -1,0 +1,132 @@
+/* slides 25, 55 */
+body {
+    margin: 0;
+    background: #ffffff;
+}
+
+/* slides 26, 42, 44, 57, 59, 49, 98 */
+#table_container {
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 14px;
+    width: 70%;
+    margin: 30px auto;
+    border: 1px solid #dddddd;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* slides 26, 94, 95, 54, 49 */
+#form_container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* slides 28, 94 */
+.form_group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* slides 28, 40 */
+.form_label {
+    font-weight: bold;
+}
+
+/* slides 28, 54, 49 */
+.form_field {
+    padding: 5px;
+    border: 1px solid #999999;
+}
+
+/* slides 25, 50, 57 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* slides 25, 35, 34, 54, 49 */
+th {
+    background: #007bba;
+    color: #ffffff;
+    padding: 10px;
+    border: 1px solid #ffffff;
+}
+
+/* slides 25, 54, 49 */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* slides 28, 45, 57 */
+.col_number {
+    text-align: center;
+    width: 60px;
+}
+
+/* slides 28, 45 */
+.col_text {
+    text-align: left;
+}
+
+/* slides 28, 45, 57 */
+.col_chkbox {
+    text-align: center;
+    width: 80px;
+}
+
+/* slides 26, 94, 95, 35, 54, 49 */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background: #eeeeee;
+    padding: 0 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* slides 30, 55 */
+#container_summary p {
+    margin: 10px 0;
+}
+
+/* slides 26, 61-63 */
+#p2 {
+    display: none;
+}
+
+/* slides 28, 31, 34, 49, 54, 40 */
+.btn-add,
+.btn-del,
+.btn-consol {
+    color: #ffffff;
+    border: none;
+    padding: 6px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* slides 28, 35 */
+.btn-add {
+    background: #00b300;
+}
+
+/* slides 28, 35 */
+.btn-del {
+    background: #ff0000;
+}
+
+/* slides 28, 35 */
+.btn-consol {
+    background: #bf8f00;
+}
+
+/* slides 26, 94, 95, 54 */
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 10px;
+}

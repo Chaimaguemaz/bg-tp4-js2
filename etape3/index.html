@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD-Persons - Etape 3</title>
+    <!-- Lien vers le fichier CSS externe -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="table_container">
+        <!-- id="persons_table" (ajouté) : pour retrouver le tableau avec getElementById -->
+        <table id="persons_table">
+            <!-- Seule la ligne d'en-tête reste : les lignes viennent du tableau "persons" en JS -->
+            <tr>
+                <th class="col_number">N°</th>
+                <th class="col_text">Nom</th>
+                <th class="col_text">Prénom</th>
+                <th class="col_number">Points</th>
+                <th class="col_chkbox">Select</th>
+            </tr>
+        </table>
+
+        <!-- Ajoute une ligne statique au clic -->
+        <button onclick="doInsertRowTable(99, 'nom', 'prenom', 10)">Ajouter</button>
+        <!-- Affiche le tableau "persons" dans la console -->
+        <button onclick="consoleTableau()">Console Tableau</button>
+    </div>
+
+    <!-- Script externe placé à la fin du body -->
+    <script src="script.js"></script>
+</body>
+</html>

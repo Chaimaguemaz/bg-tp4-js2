@@ -1,0 +1,53 @@
+/* slides 26, 42, 57, 59, 35, 54, 98 */
+#table_container {
+    width: 80%;
+    margin: 30px auto;
+    font-family: Calibri, sans-serif;
+    background-color: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+}
+
+/* slides 25, 50, 57 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* slides 25, 35, 34, 54, 44 */
+th {
+    background-color: #007bba;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* slides 25, 54, 49, 44 */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/* slides 28, 45, 57 */
+.col_number {
+    text-align: center;
+    width: 8%;
+}
+
+/* slides 28, 45, 57 */
+.col_text {
+    text-align: left;
+    width: 35%;
+}
+
+/* slides 28, 45, 57 */
+.col_chkbox {
+    text-align: center;
+    width: 8%;
+}
+
+/* slides 25, 55 */
+button {
+    margin-top: 5px;
+}

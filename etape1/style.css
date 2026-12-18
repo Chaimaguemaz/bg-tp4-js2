@@ -1,0 +1,44 @@
+/* Ici on utilise une police Calibri en premier choix (slide 42) */
+body {
+    font-family: Calibri, Arial, sans-serif;
+}
+
+/* Ici on utilise un sélecteur par id (slide 26) */
+#table_container {
+    width: 80%;              /* largeur (slide 57) */
+    margin: 40px auto;       /* centrage du bloc (slide 59) */
+    padding: 20px;           /* espace intérieur (slide 54) */
+    box-shadow: 2px 4px 8px 3px grey;  /* ombre (slide 98) */
+}
+
+/* Ici on utilise un sélecteur par élément (slide 25) */
+table {
+    width: 100%;
+    border-collapse: collapse;   /* fusionner les bordures (slide 50) */
+}
+
+th {
+    background-color: #0a7bbd;   /* couleur de fond (slide 35) */
+    color: white;                /* couleur du texte (slide 34) */
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #ddd;      /* bordure (slide 49) */
+}
+
+/* Ici on utilise un sélecteur par classe (slide 28) */
+.col_number {
+    text-align: center;          /* alignement du texte (slide 45) */
+    width: 60px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 80px;
+}

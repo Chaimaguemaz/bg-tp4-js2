@@ -1,0 +1,45 @@
+/* slides 26, 42, 44, 35, 49, 57, 59, 98 */
+#table_container {
+    width: 80%;
+    margin: 30px auto;
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 14px;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+/* slides 25, 50, 57 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* slides 25, 35, 34, 54 */
+th {
+    background: #007bbd;
+    color: white;
+    padding: 10px;
+}
+
+/* slides 25, 54, 49 */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* slides 28, 45, 57 */
+.col_number { text-align: center; width: 70px; }
+/* slides 28, 45, 57 */
+.col_text   { text-align: left; }
+/* slides 28, 45, 57 */
+.col_chkbox { text-align: center; width: 80px; }
+
+/* slides 26, 94, 95, 35, 54, 49 */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background: #eeeeee;
+    padding: 0 15px;
+    border-bottom: 1px solid #ddd;
+}
